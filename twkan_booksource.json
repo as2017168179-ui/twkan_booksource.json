@@ -1,0 +1,21 @@
+{
+  "bookSourceName": "台灣小說網",
+  "bookSourceUrl": "https://twkan.com",
+  "enable": true,
+  "searchUrl": "https://twkan.com/modules/article/search.php?searchkey={{key}}",
+  "ruleSearchList": "div.novellist li",
+  "ruleSearchName": "a@text",
+  "ruleSearchAuthor": "span@text",
+  "ruleSearchCoverUrl": "img@src",
+  "ruleSearchIntro": "p@text",
+  "ruleSearchUrl": "a@href",
+  "ruleBookName": "meta[property=og:novel:book_name]@content",
+  "ruleBookAuthor": "meta[property=og:novel:author]@content",
+  "ruleBookIntro": "meta[property=og:description]@content",
+  "ruleBookCoverUrl": "meta[property=og:image]@content",
+  "ruleChapterListUrl": "meta[property=og:novel:read_url]@content",
+  "ruleChapterList": "div#list a",
+  "ruleChapterName": "a@text",
+  "ruleChapterUrl": "a@href",
+  "ruleContent": "div#content@html"
+}
